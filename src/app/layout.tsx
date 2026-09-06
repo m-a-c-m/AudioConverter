@@ -5,42 +5,18 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://miguelacm.es/tools
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: "Conversor de Audio Online Gratis — MP3, WAV, OGG, FLAC, M4A, Opus",
-    template: "%s | Audio Converter",
-  },
-  description:
-    "Convierte archivos de audio entre MP3, WAV, OGG, FLAC, M4A y Opus directamente en tu navegador, con control de bitrate para formatos con pérdida. Sin subir nada a ningún servidor.",
-  keywords: [
-    "conversor de audio online gratis",
-    "convertir mp3 a wav online",
-    "audio converter gratis",
-    "convertir wav a mp3 online",
-    "flac to mp3 online",
-    "convertir audio a opus",
-  ],
+  title: { default: "Audio Converter — Free Online Tool", template: "%s | Audio Converter" },
+  description: "Convert between MP3, WAV, OGG, FLAC, M4A and Opus with bitrate control.",
   authors: [{ name: "Miguel Ángel Colorado Marin", url: "https://miguelacm.es" }],
   creator: "Miguel Ángel Colorado Marin",
-  openGraph: {
-    title: "Conversor de Audio Online Gratis — MP3, WAV, OGG, FLAC, M4A, Opus",
-    description:
-      "Convierte tu audio entre 6 formatos distintos con control de bitrate, todo en el navegador. Por MACM.",
-    url: SITE_URL,
-    siteName: "Audio Converter — MACM",
-    type: "website",
-    locale: "es_ES",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Conversor de Audio Online Gratis — MP3, WAV, OGG, FLAC, M4A, Opus",
-    description: "Conversor de audio MP3/WAV/OGG/FLAC/M4A/Opus en el navegador. Por MACM · miguelacm.es",
-  },
+  openGraph: { title: "Audio Converter — Free Online Tool", description: "Convert between MP3, WAV, OGG, FLAC, M4A and Opus with bitrate control.", url: SITE_URL, siteName: "Audio Converter — MACM", type: "website" },
+  twitter: { card: "summary_large_image", title: "Audio Converter — Free Online Tool", description: "Convert between MP3, WAV, OGG, FLAC, M4A and Opus with bitrate control." },
   robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="en">
       <head>
         <link rel="author" href="https://miguelacm.es" />
         <meta name="author" content="Miguel Ángel Colorado Marin" />
@@ -49,24 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="antialiased">
         {children}
         <footer className="pb-8 text-center text-xs text-text-muted/40">
-          ⚡ por{" "}
-          <a
-            href="https://miguelacm.es"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            MACM · miguelacm.es
-          </a>
+          ⚡ by{" "}
+          <a href="https://miguelacm.es" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">MACM · miguelacm.es</a>
           {" · "}
-          <a
-            href="https://github.com/m-a-c-m/AudioConverter"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            Código abierto
-          </a>
+          <a href="https://github.com/m-a-c-m/AudioConverter" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">Open source</a>
         </footer>
       </body>
     </html>

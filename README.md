@@ -1,6 +1,6 @@
-# 🔄 Audio Converter — Conversor de formatos de audio
+# Audio Converter — Free Online Tool
 
-**Free Audio Converter.** Convert audio between MP3, WAV, OGG, FLAC, M4A and Opus directly in the browser, with bitrate control for lossy formats, powered by FFmpeg.wasm. No sign-up, no ads, 100% client-side.
+**Audio Converter.** Convert between MP3, WAV, OGG, FLAC, M4A and Opus with bitrate control. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/audio-converter](https://miguelacm.es/tools/audio-converter)
 
@@ -13,13 +13,9 @@
 
 ## ✨ Features
 
-- **6 formatos / 6 formats:** MP3, WAV, OGG, FLAC, M4A, Opus
-- **Control de bitrate / Bitrate control:** adjustable for lossy formats
-- **FFmpeg.wasm:** real codec conversion running entirely client-side
-- **Sin límite / No limit:** no artificial file size cap
-- **Sin servidor / Zero server:** Everything runs in the browser — nothing is ever uploaded
-- **Embebible / Embeddable:** Use it as an iframe on any website
-- **Open source:** MIT license, use it freely
+- **🔁 Six formats:** MP3, WAV, OGG, FLAC, M4A and Opus both ways.
+- **🎚️ Bitrate control:** Pick the quality/size trade-off yourself.
+- **🔒 100% private:** Conversion runs locally with FFmpeg.wasm.
 
 ---
 
@@ -45,15 +41,13 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-converter
 
 ## 📦 Embed on your website
 
-### Iframe (plug & play)
-
 ```html
 <iframe
   src="https://miguelacm.es/embed/audio-converter"
   width="100%"
   height="700"
   style="border:none;border-radius:12px;"
-  title="Conversor de Audio Online Gratis — MP3, WAV, OGG, FLAC, M4A, Opus — miguelacm.es"
+  title="Audio Converter — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
@@ -62,11 +56,11 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-converter
 
 ```html
 <a href="https://miguelacm.es/tools/audio-converter" target="_blank" rel="noopener">
-  Conversor de audio gratis por MACM
+  Audio Converter — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -74,11 +68,12 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-converter
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |
-| [FFmpeg.wasm](https://ffmpegwasm.netlify.app/) | 0.12 | Audio processing (WASM, in-browser) |
+| `@ffmpeg/ffmpeg` | — | Core logic |
+| `@ffmpeg/util` | — | Core logic |
 
 ---
 
